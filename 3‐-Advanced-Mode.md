@@ -1,13 +1,13 @@
 Advanced Mode
 
-CSV Special Games/Mapper 
+Editable CSV Special Games/Mapper 
 -----
 AA
 
-CSV NOR Flash / Algo
+Editable CSV NOR Flash compatibility
 -----
 AA
 
-CSV SMS / GAME GEAR Gamelist
+Editable CSV SMS / GAME GEAR Gamelist
 -----
 AA
