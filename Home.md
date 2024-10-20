@@ -47,6 +47,11 @@ Where i can buy it ?
 
 https://www.tindie.com/products/xdeath/md-dumper-usb-megadrive-cartridge-readerwriter/
 
+Troubleshooting
+-----
+
+Sorry for You :D 
+
 Special Thanks
 -----
 Me
