@@ -14,7 +14,14 @@ Hardware is based on an Cortex ARM processor directly wired on the Megadrive Car
 | GAME GEAR ROM Dump                          | :white_check_mark: |
 | PC Engine rom Dump                          | :arrows_counterclockwise: |
 
-How to use it ?
+How to use it ? (Command Line)
+-----
+
+You just need an USB-C to USB. <br>
+Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
+Start the software. Enjoy ! <br>
+
+How to use it ? (GUI)
 -----
 
 You just need an USB-C to USB. <br>
@@ -24,10 +31,16 @@ Start the software. Enjoy ! <br>
 Operating System Compatibility
 -----
 
-Microsoft Windows 10
+Microsoft Windows 7-8-10-11
 Linux
 
 Where i can buy it ?
 -----
 
 https://www.tindie.com/products/xdeath/md-dumper-usb-megadrive-cartridge-readerwriter/
+
+Special Thanks
+-----
+Me
+Me
+Me
