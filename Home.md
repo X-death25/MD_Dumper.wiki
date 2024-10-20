@@ -13,9 +13,13 @@ Hardware is based on an Cortex ARM processor directly wired on the Megadrive Car
 | SRAM Backup Memory Classic                  | :white_check_mark: |
 | SRAM Backup Memory Bankswitch               | :white_check_mark: |
 | Rewrite Krikzz flashkit cart or compatible  | :white_check_mark: |
+| Rewrite 64 MEG flash cartridge (bankswitch) | :arrows_counterclockwise: |
+| ROM Dump in Sega Lock-on mode               | :white_check_mark: |
+| ROM Dump in Super Street Fighter II mapper  | :white_check_mark: |
 | Master System / MARK III ROM Dump           | :white_check_mark: |
 | GAME GEAR ROM Dump                          | :white_check_mark: |
-| PC Engine rom Dump                          | :arrows_counterclockwise: |
+| PC Engine ROM Dump                          | :arrows_counterclockwise: |
+| Open-Everdrive support                      | :arrows_counterclockwise: |
 
 How to use it ? (Command Line)
 -----
