@@ -5,6 +5,8 @@ Hardware is based on an Cortex ARM processor directly wired on the Megadrive Car
 
 <img src="https://cdn.tindiemedia.com/images/resize/YpRgW9uyvyjQ5KgXSU_0zA7al5s=/p/full-fit-in/1200x800/i/210181/products/2024-07-03T17%3A28%3A00.681Z-DSC_0119.JPG?1720002497"/> 
 
+Supported Features
+-----
 
 | Feature | Implemented |
 | ------- | ----------- |
