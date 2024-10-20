@@ -1,1 +1,0 @@
-This page explain all of the Features of MD-Dumper
