@@ -1,6 +1,6 @@
 This page explain all of the Features of MD-Dumper 
 
-GAME ROM Dump
+[How to use it ? (Command Line)]
 -----
 
 You just need an USB-C to USB. <br>
