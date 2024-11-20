@@ -29,9 +29,19 @@ Supported Features
 How to use it ? (Command Line)
 -----
 
-You just need an USB-C to USB. <br>
-Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
-Start the software. Enjoy ! <br>
+*Read a cartridge in automatic mode : MD_Dumper -read auto
+
+*Read a cartridge in bankswitch mapper mode : MD_Dumper -read bankswitch
+
+*Read a cartridge in manual mode : MD_Dumper -read manual _size_ _system_
+   
+     _size_ is the output file size for ROM Dump
+     _system_ is the host system : md for megadrive   sms for Master System / Mark3   gg for Game Gear
+
+     exemple 1 : MD_Dumper -read manual 64 md : force read 64 Ko of the cartridge in Megadrive mode
+     exemple 2 : MD_Dumper -read manual 1024 gg : force read 1024 Ko of the cartridge in Game Gear mode
+
+these manual option can be usefull with non correct header.
 
 How to use it ? (GUI)
 -----
