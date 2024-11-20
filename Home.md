@@ -31,6 +31,8 @@ How to use it ? (Command Line)
 
 *Read a cartridge in automatic mode : MD_Dumper -read auto
 
+     Automatic mode will use cartridge header game information for calculate all needed infos
+
 *Read a cartridge in bankswitch mapper mode : MD_Dumper -read bankswitch
 
 *Read a cartridge in manual mode : MD_Dumper -read manual _size_ _system_
