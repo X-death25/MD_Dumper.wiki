@@ -13,7 +13,7 @@ Backup Memory Dump
 Microsoft Windows 7-8-10-11
 Linux
 
-GAME ROM Write
+Backup Memory Read
 -----
 
 You just need an USB-C to USB. <br>
