@@ -49,9 +49,29 @@ these manual option can be usefull with non correct header.
 How to use it ? (GUI)
 -----
 
-You just need an USB-C to USB. <br>
-Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
-Start the software. Enjoy ! <br>
+You can start gui mode by sending command -gui. <br>
+exemple : MD_Dumper -gui
+If your operating system is Windows you can also use the shortcut MD_Dumper_GUI.bat in the main folder  <br>
+
+Gui works in the same way as CLI : <br>
+
+1 . You need to choose Read or Write mode. <br>
+       Read will dump cartridge to a file in your computer. <br>
+       Write will send selected file to the specified memory on the cartridge. <br>
+
+2 . You need to choose source memory <br>
+
+       ROM "Read Only Memory" is the game memory on the cartridge . <br>
+       Backup RAM is the memory used to store your progress on the cartridge . <br>
+
+3 . You need to select memory size or use header info stored in the cartridge <br>
+
+4 . Finally select main system : Megadrive , Master System ( SMS ) or Game Gear (GG) <br>
+
+*5 (optionnal) . Special option Bankswitch mode will force read in mapper mode Super Street Fighter 2 <br>
+
+*6 (optionnal) . For Backup Memory read Serial I²C and Serial SPI is not yet supported, only few official games support it <br>
+
 
 Operating System Compatibility
 -----
@@ -67,10 +87,16 @@ https://www.tindie.com/products/xdeath/md-dumper-usb-megadrive-cartridge-readerw
 Troubleshooting
 -----
 
-Sorry for You :D 
+You can open an issue here in the Github.
+You can also join the Discord for see an active and pleasant area 🥇  https://discord.gg/8AtuA29Dnw
 
 Special Thanks
 -----
-Me
-Me
-Me
+
+- paulfertser for his code on how to use usb hid on stm32 , it's the first piece of my first version of md dumper https://github.com/paulfertser/stm32-tx-hid
+- libopencm3 for the very cool STM32 dev lib.
+- ichigobankai for some low level arm optimisation and the Master System / Game gear part. 
+- Marv17 for a lot of hardware and software test.
+- Jackobo (Akina Usagi) for the beautiful GUI.
+- Sik for his wonderfull website about Megadrive hardware / dev info https://plutiedev.com/
+- Libcsv used in the software https://github.com/rgamble/libcsv  author : rgamble
