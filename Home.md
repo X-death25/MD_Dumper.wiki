@@ -87,8 +87,9 @@ https://www.tindie.com/products/xdeath/md-dumper-usb-megadrive-cartridge-readerw
 Troubleshooting
 -----
 
-You can open an issue here in the Github.
-You can also join the Discord for see an active and pleasant area 🥇  https://discord.gg/8AtuA29Dnw
+You can open an issue here in the Github. <br>
+You can also join the Discord for see an active and pleasant area 🥇  <br>
+https://discord.gg/8AtuA29Dnw
 
 Special Thanks
 -----
