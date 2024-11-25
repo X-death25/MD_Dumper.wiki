@@ -29,9 +29,9 @@ Dump a Sega Cartridge
 -Press the button and wait until all led is turning off.  <br>
 -Run MD_Dumper_GUI.bat and click on the Launch button.  <br>
 -Wait until dump is finished .  <br>
-    -A file named dump_smd.bin is created for a Sega Megadrive Cartridge dump.
-    -A file named dump_sms.sms is created for a Sega Master System Cartridge dump.
-    -A file named dump_gg.gg is created for a Sega Game Gear Cartridge dump.  
+    -A file named dump_smd.bin is created for a Sega Megadrive Cartridge dump. <br>
+    -A file named dump_sms.sms is created for a Sega Master System Cartridge dump. <br>
+    -A file named dump_gg.gg is created for a Sega Game Gear Cartridge dump.  <br> 
 
 Rewrite Third party Cartridge
 -----
