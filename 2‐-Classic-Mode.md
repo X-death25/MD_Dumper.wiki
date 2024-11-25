@@ -37,9 +37,16 @@ Dump a Sega Cartridge
 Rewrite Third party Cartridge
 -----
 
-You just need an USB-C to USB. <br>
-Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
-Start the software. Enjoy ! <br>
+_Rewrite mode support only sega megadrive system_
+
+-Insert Krizz FlashKit or compatible cartridge on the dumper.  <br>
+-Press the button and wait until all led is turning off.  <br>
+-Run MD_Dumper_GUI.bat and click on the Write Mode button.  <br>
+-Select Write and ROM option. <br>
+-click on the Launch button.  <br>
+-Select your rom file  <br>
+-Wait until operation is completed  <br>
+-You can turn off dumper and put cartridge on your console  <br>
 
 Backup Memory Read
 -----
