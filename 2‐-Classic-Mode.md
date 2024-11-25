@@ -7,7 +7,7 @@ Installation ( Windows )
 -Plug the USB Cable.  <br>
 -Wait for Windows automatic hardware installation. <br>
 -Launch USB View ( in the tools folder).  <br>
--if everything is ok you should see USB2 Sega Dumper and it's informations.  <br>
+-if everything is ok you should see "MD Dumper STM32F1" and it's informations.  <br>
 
 -if you see a yellow warning that's mean no driver is currently attached to Sega
 Dumper so you must use Zadig to force WinUSB driver to Sega Dumper.  <br>
