@@ -5,7 +5,7 @@ Installation ( Windows )
 
 -Download Lastest release for Windows in the Github and extract it in a new or any folder.  <br>
 -Plug the USB Cable.  <br>
--Wait for Windows automatic hardware installation.
+-Wait for Windows automatic hardware installation. <br>
 -Launch USB View ( in the tools folder).  <br>
 
 You just need an USB-C to USB. <br>
