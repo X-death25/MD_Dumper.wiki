@@ -25,7 +25,8 @@ Dump a Sega Cartridge
 -----
 
 -Insert a compatible Sega cartridge on the dumper.  <br>
--Sega Megadrive Cartridge can be inserted directly , Master system / Game gear need an adaptator ( official and third party is supported as well).  <br>
+-Sega Megadrive Cartridge can be inserted directly , Master system / Game gear need an adaptator <br>
+( official and third party is supported as well).  <br>
 -Press the button and wait until all led is turning off.  <br>
 -Run MD_Dumper_GUI.bat and click on the Launch button.  <br>
 -Wait until dump is finished .  <br>
