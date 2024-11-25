@@ -16,6 +16,8 @@ Dumper so you must use Zadig to force WinUSB driver to Sega Dumper.  <br>
 
 https://zadig.akeo.ie/
 
+<img src="https://github.com/X-death25/MD_Dumper/blob/main/github_gfx/zadig.png" data-canonical-src="https://github.com/X-death25/MD_Dumper/blob/main/github_gfx/zadig.png" width="50%" /> 
+
 
 MD Dumper STM32F1
 
