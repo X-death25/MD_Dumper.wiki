@@ -19,9 +19,7 @@ Dumper so you must use Zadig to force WinUSB driver to Sega Dumper.  <br>
 Installation (Linux)
 -----
 
-You just need an USB-C to USB. <br>
-Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
-Start the software. Enjoy ! <br>
+.......  <br>
 
 Dump a Sega Cartridge
 -----
