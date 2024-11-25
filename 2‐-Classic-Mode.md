@@ -24,8 +24,8 @@ Installation (Linux)
 Dump a Sega Cartridge
 -----
 
-Microsoft Windows 7-8-10-11
-Linux
+-Insert a compatible Sega cartridge on the dumper.  <br>
+-Sega Megadrive Cartridge can be inserted directly , Master system / Game gear need an adaptator ( official and third party is supported as well).  <br>
 
 Rewrite Third party Cartridge
 -----
