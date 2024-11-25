@@ -13,18 +13,8 @@ Installation ( Windows )
 
 -if you see a yellow warning that's mean no driver is currently attached to Sega
 Dumper so you must use Zadig to force WinUSB driver to Sega Dumper.  <br>
-
-https://zadig.akeo.ie/
-
-<img src="https://github.com/X-death25/MD_Dumper/blob/main/github_gfx/zadig.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper/blob/main/github_gfx/zadig.PNG" width="50%" /> 
-
-
-MD Dumper STM32F1
-
-You just need an USB-C to USB. <br>
-Connect the dumper to the PC and wait blue led activation. Insert game cartridge.  <br>
-Start the software. Enjoy ! <br>
-
+-After first installation process just disconnect and reconnect USB cable.  <br>
+-You can launch & use MD Dumper :) .  <br>
 
 Installation (Linux)
 -----
