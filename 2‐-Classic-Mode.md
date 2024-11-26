@@ -1,4 +1,4 @@
-This page explain all of the Features of MD-Dumper 
+This page explain all of the basic features of MD-Dumper 
 
 Installation ( Windows )
 -----
@@ -51,11 +51,26 @@ _Rewrite mode support only sega megadrive system_
 Backup Memory Read
 -----
 
-Microsoft Windows 7-8-10-11
-Linux
+_Dump backup memory support only sega megadrive system_
+
+-Insert your game cartridge on the dumper.  <br>
+-Press the button and wait until all led is turning off.  <br>
+-Run MD_Dumper_GUI.bat and click on the Read Mode button.  <br>
+-Kepp the Auto button option. <br>
+-click on the Launch button.  <br>
+-Wait until operation is completed  <br>
+-You can turn off dumper. <br>
+-Two files is created dump_smd.srm is a compatible save game for use with emu or flashcard | raw.srm is an 1:1 dump of all the bytes stored on the backup ram. <br>
 
 Backup Memory Write
 -----
 
-Microsoft Windows 7-8-10-11
-Linux
+_Write backup memory support only sega megadrive system_
+
+-Insert your game cartridge on the dumper.  <br>
+-Press the button and wait until all led is turning off.  <br>
+-Run MD_Dumper_GUI.bat and click on the Write Mode button.  <br>
+-Kepp the Auto button option. <br>
+-Select your save file  <br>
+-Wait until operation is completed  <br>
+-You can turn off dumper and put cartridge on your console you will find your save data  <br>
