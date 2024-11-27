@@ -1,8 +1,8 @@
-Advanced Mode
+This page explain all of the extended features of MD-Dumper
 
-Manual Dump mode
+Manual Mode
 -----
-BB
+You can also use MD Dumper in manual mode.
 
 Editable CSV Special Games/Mapper 
 -----
