@@ -1,5 +1,9 @@
 Advanced Mode
 
+Manual Dump mode
+-----
+BB
+
 Editable CSV Special Games/Mapper 
 -----
 AA
