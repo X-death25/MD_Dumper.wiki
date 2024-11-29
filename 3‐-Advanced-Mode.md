@@ -23,7 +23,9 @@ Games is described as follow :  <br>
  -Save type in 1 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
  -Save size in 2 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
  -Game Name in 32 bytes : .  <br>
- -Mapper Name in 32 bytes : .  <br>    
+ -Mapper Name in 32 bytes : .  <br> 
+
+<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview02.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview03.png" width="49%" />   
 
 Editable CSV NOR Flash compatibility
 -----
