@@ -46,4 +46,14 @@ Flash Chip is described as follow :  <br>
 
 Editable CSV SMS / GAME GEAR Gamelist
 -----
-AA
+In the main folder of MD Dumper you can find a third csv file named sms-gg_crc.csv.  <br>
+This file is loaded at the start of MD Dumper and add all of the entry into MD Dumper Database.  <br>
+You can use it for forcing Master System / Game Gear games to be detected.  <br>
+It can be usefull for add Homebrew , this file only add official games.  <br>
+SMS/GG games is described as follow :  <br>
+ -CRC32 of the first bank stored in 8 bytes. <br>
+ -CRC32 of the game stored in 8 bytes. <br>
+ -Game Size stored in 4 bytes.  0512 = 512Kb / 4MB  1024 = 1024 Kb / 8MB  <br>
+ -Game Type stored in 3 bytes.  SMS or " GG" with one space before GG  <br>
+ -Game Name in 48 bytes. Displayed Game Name in MD Dumper Software <br>
+ -Game Region in 20 bytes. Displayed Game Region in MD Dumper Software <br>
