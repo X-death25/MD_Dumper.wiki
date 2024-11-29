@@ -11,8 +11,8 @@ Extra Features
 
 PC Engine ROM Dump
 -----
-AA
+ToDO
 
 PC Engine ROM Write
 -----
-AA
+ToDO
