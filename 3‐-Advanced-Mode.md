@@ -25,7 +25,7 @@ Games is described as follow :  <br>
  -Game Name in 32 bytes : .  <br>
  -Mapper Name in 32 bytes : .  <br> 
 
-<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview02.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview03.png" width="49%" />   
+<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview03.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview03.png" width="49%" />   
 
 Editable CSV NOR Flash compatibility
 -----
