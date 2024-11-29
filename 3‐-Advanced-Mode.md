@@ -15,13 +15,13 @@ In the main folder of MD Dumper you can find a csv file named gameslist.csv.  <b
 This file is loaded at the start of MD Dumper and add all of the entry into MD Dumper Database.  <br>
 You can use it for adding special games without rewrite the executable software.  <br>
 Games is described as follow :  <br>
- Checksum stored in 4 bytes.  <br>
- ROM Size stored in 4 bytes.  <br>
- Mapper type in 1 byte :  1 : SVP Mapper , 2 : SSFII Mapper , 3 : Lock-ON Mapper , 4 : Extended SSFII Mapper , 5 : Pier Solar Mapper , 6 : Papirum Mapper.   <br>
- Save type in 1 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
- Save size in 2 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
- Game Name in 32 bytes : .  <br>
- Mapper Name in 32 bytes : .  <br>    
+ -Checksum stored in 4 bytes.  <br>
+ -ROM Size stored in 4 bytes.  <br>
+ -Mapper type in 1 byte :  1 : SVP Mapper , 2 : SSFII Mapper , 3 : Lock-ON Mapper , 4 : Extended SSFII Mapper , 5 : Pier Solar Mapper , 6 : Papirum Mapper.   <br>
+ -Save type in 1 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
+ -Save size in 2 byte : 0 : No Backup Memory , 1 : Parallel Backup Memory , 4 : Serial Memory .  <br>
+ -Game Name in 32 bytes : .  <br>
+ -Mapper Name in 32 bytes : .  <br>    
 
 Editable CSV NOR Flash compatibility
 -----
