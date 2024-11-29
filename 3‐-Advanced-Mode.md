@@ -58,4 +58,4 @@ SMS/GG games is described as follow :  <br>
  -Game Name in 48 bytes. Displayed Game Name in MD Dumper Software <br>
  -Game Region in 20 bytes. Displayed Game Region in MD Dumper Software <br>
 
-<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.png" width="49%" /> 
+<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.png" width="100%" /> 
