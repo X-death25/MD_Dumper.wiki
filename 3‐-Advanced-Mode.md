@@ -8,6 +8,8 @@ You can specify how the cartridge will be read : flat mode or Bankswitch mode.  
 You can force size of the output rom file.  <br>
 You can force system : MD , SMS , GG <br>
 
+<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview02.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview02.png" width="49%" />
+
 Editable CSV Special Games/Mapper 
 -----
 
