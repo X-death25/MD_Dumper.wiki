@@ -32,7 +32,7 @@ Editable CSV NOR Flash compatibility
 
 In the main folder of MD Dumper you can find a second csv file named flashlist.csv.  <br>
 This file is loaded at the start of MD Dumper and add all of the entry into MD Dumper Database.  <br>
-You can use it for forcing flash chip to use one of the embedded write / erease algos.  <br>
+You can use it for forcing flash chip to use one of the embedded write / erase algos.  <br>
 Flash Chip is described as follow :  <br>
  -ChipID stored in 4 bytes. it's the concat of Device and Manufacturer ID  <br>
  -Chip Size stored in 3 bytes.  001 = 1Mo/8MB 002= 2Mo/16MB etc... <br>
@@ -57,3 +57,5 @@ SMS/GG games is described as follow :  <br>
  -Game Type stored in 3 bytes.  SMS or " GG" with one space before GG  <br>
  -Game Name in 48 bytes. Displayed Game Name in MD Dumper Software <br>
  -Game Region in 20 bytes. Displayed Game Region in MD Dumper Software <br>
+
+<img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview05.png" width="49%" /> 
