@@ -35,12 +35,12 @@ This file is loaded at the start of MD Dumper and add all of the entry into MD D
 You can use it for forcing flash chip to use one of the embedded write / erease algos.  <br>
 Flash Chip is described as follow :  <br>
  -ChipID stored in 4 bytes. it's the concat of Device and Manufacturer ID  <br>
- -Chip Size stored in 3 bytes.  <br> 001 = 1Mo/8MB 002= 2Mo/16MB etc... <br>
- -Erase Algo in 1 byte.  <br> Algo selection for Erase Algo <br>
- -Write Algo in 1 byte.  <br> Algo selection for Write Algo <br>
- -Chip Name in 11 bytes.  <br> Displayed flash Name in MD Dumper Software <br>
- -Chip VCC in 2 bytes.  <br> Displayed flash Voltage in MD Dumper Software <br>
- -Manufacturer in 18 bytes.  <br> Displayed flash Manufacturer in MD Dumper Software <br>
+ -Chip Size stored in 3 bytes.  001 = 1Mo/8MB 002= 2Mo/16MB etc... <br>
+ -Erase Algo in 1 byte.  Algo selection for Erase Algo <br>
+ -Write Algo in 1 byte.  Algo selection for Write Algo <br>
+ -Chip Name in 11 bytes. Displayed flash Name in MD Dumper Software <br>
+ -Chip VCC in 2 bytes.   Displayed flash Voltage in MD Dumper Software <br>
+ -Manufacturer in 18 bytes.  Displayed flash Manufacturer in MD Dumper Software <br>
 
 <img src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview04.PNG" data-canonical-src="https://github.com/X-death25/MD_Dumper_CLI/blob/main/github_gfx/preview04.png" width="49%" /> 
 
